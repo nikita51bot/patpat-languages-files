@@ -134,6 +134,9 @@
 	"patpat.modmenu.option.skip_outdated_animations_enabled.name":"Пропускать устаревшие анимации",
 	"patpat.modmenu.option.sounds_volume.description":"Общая громкость звуков поглаживаний.",
 	"patpat.modmenu.option.sounds_volume.name":"Громкость",
+	"patpat.modmenu.option.stats.description":"Показывает, кого вы гладите чаще всего и каких мобов ещё не погладили.",
+	"patpat.modmenu.option.stats.name":"Статистика поглаживаний",
+	"patpat.modmenu.option.stats.text":"Открыть",
 	"patpat.modmenu.title":"Экран настройки клиентской части PatPat",
 	"patpat.stats.album.not_patted_hint":"Ещё не поглажен. Найти и погладить!",
 	"patpat.stats.album.order.alphabet":"Сначала: по алфавиту",
@@ -162,7 +165,6 @@
 	"patpat.stats.rank.progress":"{0} (до следующего звания: {1})",
 	"patpat.stats.rank.timid":"Робкая ладошка",
 	"patpat.stats.share":"Доля от всех: {0}",
-	"patpat.stats.test_button":"Статистика (тест)",
 	"patpat.title":"PatPat",
 	"patpat.title.client":"PatPat Клиент",
 	"patpat.warn.old_version_mod":"У вас старая версия мода, которая в будущих обновлениях плагина перестанет поддерживаться. Постарайтесь обновиться как можно скорее!"
