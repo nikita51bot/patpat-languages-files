@@ -64,6 +64,10 @@
 	"patpat.command.ratelimit.set.interval":"Установлен интервал выдачи токенов: {0}",
 	"patpat.command.ratelimit.set.limit":"Установлен лимит токенов: {0}",
 	"patpat.command.reload":"Конфиг успешно перезагружен",
+
+	"patpat.command.reload.broken":"В конфиге ошибка, оставлены прежние настройки. Файл с ошибкой сохранён как {0}",
+
+	"patpat.command.reload.permission_restart":"Право {0} заработает после перезапуска сервера",
 	"patpat.formatter.enabled_or_disabled.false":"Выключено",
 	"patpat.formatter.enabled_or_disabled.true":"Включено",
 	"patpat.keybinding.pat":"Погладить сущность",

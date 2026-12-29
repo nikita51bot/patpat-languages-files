@@ -101,6 +101,10 @@
 	"patpat.command.list.info.content": "{0} player(s) in the list:",
 	"patpat.command.list.empty": "*empty*",
 	"patpat.command.reload": "Config reloaded successfully",
+
+	"patpat.command.reload.broken": "Config has errors, previous settings were kept. Broken file was saved as {0}",
+
+	"patpat.command.reload.permission_restart": "Permission {0} will start working after server restart",
 	"patpat.command.info.platform": "Platform: {0}",
 	"patpat.command.info.minecraft_version": "Minecraft Version: {0}",
 	"patpat.command.info.version": "Version: {0}",
